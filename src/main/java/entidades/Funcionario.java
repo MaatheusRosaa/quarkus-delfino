@@ -3,6 +3,7 @@ package entidades;
 
 import jakarta.persistence.*;
 import lombok.Data;
+import com.fasterxml.jackson.annotation.JsonIgnore;
 
 import java.util.List;
 
@@ -16,5 +17,6 @@ public class Funcionario {
     private String cpf;
 
     @OneToMany(mappedBy = "funcionario")
+    @JsonIgnore
     private List<Venda> vendas;
 }

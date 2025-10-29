@@ -1,0 +1,131 @@
+{
+  "info": {
+    "name": "Quarkus Delfino - Endpoints",
+    "_postman_id": "b9a6b9de-7b2f-4c9a-9a4a-111111111111",
+    "description": "Coleção com requisições para listar entidades do projeto Quarkus.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Listar Categorias",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/categorias",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "categorias"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Listar Clientes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/clientes",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "clientes"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Listar Fabricantes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/fabricantes",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "fabricantes"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Listar Funcionários",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/funcionarios",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "funcionarios"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Listar Produtos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/produtos",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "produtos"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Listar Vendas",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/vendas",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "vendas"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Listar Itens de Venda",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/itens-venda",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "itens-venda"
+          ]
+        }
+      }
+    }
+  ],
+  "event": [],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8080"
+    }
+  ]
+}
+
+

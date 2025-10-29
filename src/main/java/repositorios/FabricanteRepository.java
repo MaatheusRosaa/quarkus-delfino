@@ -1,0 +1,16 @@
+package repositorios;
+
+import entidades.Fabricante;
+import io.quarkus.hibernate.orm.panache.PanacheRepository;
+import jakarta.enterprise.context.ApplicationScoped;
+
+@ApplicationScoped
+public class FabricanteRepository implements PanacheRepository<Fabricante> {
+}
+
+
+
+
+
+
+
